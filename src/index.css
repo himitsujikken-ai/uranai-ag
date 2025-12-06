@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Antique&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-100 font-sans;
+    background-image: radial-gradient(circle at 50% 50%, #1a0b2e 0%, #0a0a1a 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  }
+
+  .text-shadow-gold {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+  }
+
+  .stars {
+    background-image:
+      radial-gradient(white, rgba(255, 255, 255, .2) 2px, transparent 3px),
+      radial-gradient(white, rgba(255, 255, 255, .15) 1px, transparent 2px);
+    background-size: 550px 550px, 350px 350px;
+    background-position: 0 0, 0 0;
+  }
+}
